@@ -114,6 +114,7 @@ a:hover {
     border: 1px solid #ddd;
     padding: 15px;
     background-color: white;
+    border-radius: 15px;
 }
 
 .contact-card img {
