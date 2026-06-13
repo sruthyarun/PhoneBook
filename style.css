@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+body {
+    background-color: #dddada;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.overlay {
+    width: 70%;
+}
+
+header {
+    width: 90%;
+    margin: auto;
+    background: #084c88;
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.logo span {
+    background: #222;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    background: white;
+    display: flex;
+    min-height: 600px;
+
+}
+
+.sidebar {
+
+    width: 200px;
+    border-right: 1px solid #ddd;
+    padding: 20px;
+}
+
+.sidebar h3,
+.sidebar h4 {
+    margin-bottom: 15px;
+    color: #3e5d78;
+}
+
+.sidebar ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.sidebar li {
+    padding: 10px 0;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    color: #223c53;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+    background-color: #f3f7f7;
+}
+
+
+section h2 {
+    margin-top: 20px;
+    color: #3870a1;
+}
+
+section div {
+    margin-top: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #1e3243;
+}
+
+a:hover {
+    color: #0c76d2;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    background-color: white;
+}
+
+.contact-card img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.details {
+    flex: 1;
+    margin-top: -5px;
+    margin-left: 8px;
+}
+
+.details h4 {
+    margin-bottom: 5px;
+}
+
+.details p {
+    color: #676565;
+    font-size: 14px;
+}
+
+button {
+    background-color: transparent;
+}
+
+.search-section {
+    display: flex;
+    flex-direction: row;
+    box-sizing: border-box;
+    padding: 10px;
+    width: 300px;
+    height: 60px;
+    border: 1px solid gray;
+    border-radius: 50px;
+    background-color: white;
+}
+
+#search {
+    width: 250px;
+    height: 40px;
+    border: none;
+    font-size: 17px;
+    padding-left: 10px;
+}
+
+#searchBtn {
+    width: 35px;
+    height: 35px;
+    border: none;
+    cursor: pointer;
+    background-image: url("./images/search2.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#search:focus {
+    outline: none;
+    border: none;
+    background-color: white;
+}
+
+#search:active {
+    outline: none;
+    border: none;
+    background-color: none;
+}
+
+.edit {
+    width: 35px;
+    height: 35px;
+    border: none;
+    cursor: pointer;
+    background-image: url("./images/edit.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.delete {
+    width: 35px;
+    height: 35px;
+    border: none;
+    cursor: pointer;
+    background-image: url("./images/delete.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.action {
+
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+#proPic {
+    width: 200px;
+    height: 200px;
+    background-image: url("./images/profilePic.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border: 1px solid rgb(210, 210, 214);
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #7397b7;
+    padding: 30px;
+    background-color: white;
+
+}
+
+#name,
+#phone {
+    width: 300px;
+    height: 50px;
+    margin-top: 10px;
+    padding-left: 10px;
+}
+
+#name:focus,
+#phone:focus {
+    outline-color: #0c76d2;
+}
+
+#save {
+    width: 100px;
+    height: 50px;
+    margin-top: 20px;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    background-color: #3471a7;
+    font-size: 18px;
+}
+
+#save:hover {
+    background-color: rgb(163, 202, 232);
+    color: #093861;
+}
